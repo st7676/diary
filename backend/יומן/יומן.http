@@ -1,0 +1,6 @@
+@יומן_HostAddress = http://localhost:5190
+
+GET {{יומן_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

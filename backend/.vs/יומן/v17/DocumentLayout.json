@@ -1,0 +1,80 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user1\\Desktop\\\u05D0\u05E0\u05D2\u05D5\u05DC\u05E8\\\u05D9\u05D5\u05DE\u05DF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FFB33BE6-9892-4833-8EEF-85B209AACA08}|\u05D9\u05D5\u05DE\u05DF\\\u05D9\u05D5\u05DE\u05DF.csproj|c:\\users\\user1\\desktop\\\u05D0\u05E0\u05D2\u05D5\u05DC\u05E8\\\u05D9\u05D5\u05DE\u05DF\\\u05D9\u05D5\u05DE\u05DF\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFB33BE6-9892-4833-8EEF-85B209AACA08}|\u05D9\u05D5\u05DE\u05DF\\\u05D9\u05D5\u05DE\u05DF.csproj|solutionrelative:\u05D9\u05D5\u05DE\u05DF\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFB33BE6-9892-4833-8EEF-85B209AACA08}|\u05D9\u05D5\u05DE\u05DF\\\u05D9\u05D5\u05DE\u05DF.csproj|c:\\users\\user1\\desktop\\\u05D0\u05E0\u05D2\u05D5\u05DC\u05E8\\\u05D9\u05D5\u05DE\u05DF\\\u05D9\u05D5\u05DE\u05DF\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFB33BE6-9892-4833-8EEF-85B209AACA08}|\u05D9\u05D5\u05DE\u05DF\\\u05D9\u05D5\u05DE\u05DF.csproj|solutionrelative:\u05D9\u05D5\u05DE\u05DF\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFB33BE6-9892-4833-8EEF-85B209AACA08}|\u05D9\u05D5\u05DE\u05DF\\\u05D9\u05D5\u05DE\u05DF.csproj|c:\\users\\user1\\desktop\\\u05D0\u05E0\u05D2\u05D5\u05DC\u05E8\\\u05D9\u05D5\u05DE\u05DF\\\u05D9\u05D5\u05DE\u05DF\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFB33BE6-9892-4833-8EEF-85B209AACA08}|\u05D9\u05D5\u05DE\u05DF\\\u05D9\u05D5\u05DE\u05DF.csproj|solutionrelative:\u05D9\u05D5\u05DE\u05DF\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Desktop\\\u05D0\u05E0\u05D2\u05D5\u05DC\u05E8\\\u05D9\u05D5\u05DE\u05DF\\\u05D9\u05D5\u05DE\u05DF\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "\u05D9\u05D5\u05DE\u05DF\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\user1\\Desktop\\\u05D0\u05E0\u05D2\u05D5\u05DC\u05E8\\\u05D9\u05D5\u05DE\u05DF\\\u05D9\u05D5\u05DE\u05DF\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "\u05D9\u05D5\u05DE\u05DF\\Controllers\\UsersController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T22:49:48.651Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Event.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Desktop\\\u05D0\u05E0\u05D2\u05D5\u05DC\u05E8\\\u05D9\u05D5\u05DE\u05DF\\\u05D9\u05D5\u05DE\u05DF\\Models\\Event.cs",
+              "RelativeDocumentMoniker": "\u05D9\u05D5\u05DE\u05DF\\Models\\Event.cs",
+              "ToolTip": "C:\\Users\\user1\\Desktop\\\u05D0\u05E0\u05D2\u05D5\u05DC\u05E8\\\u05D9\u05D5\u05DE\u05DF\\\u05D9\u05D5\u05DE\u05DF\\Models\\Event.cs",
+              "RelativeToolTip": "\u05D9\u05D5\u05DE\u05DF\\Models\\Event.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T22:48:42.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EventsController.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Desktop\\\u05D0\u05E0\u05D2\u05D5\u05DC\u05E8\\\u05D9\u05D5\u05DE\u05DF\\\u05D9\u05D5\u05DE\u05DF\\Controllers\\EventsController.cs",
+              "RelativeDocumentMoniker": "\u05D9\u05D5\u05DE\u05DF\\Controllers\\EventsController.cs",
+              "ToolTip": "C:\\Users\\user1\\Desktop\\\u05D0\u05E0\u05D2\u05D5\u05DC\u05E8\\\u05D9\u05D5\u05DE\u05DF\\\u05D9\u05D5\u05DE\u05DF\\Controllers\\EventsController.cs",
+              "RelativeToolTip": "\u05D9\u05D5\u05DE\u05DF\\Controllers\\EventsController.cs",
+              "ViewState": "AQIAACYAAAAAAAAAAAAAwBwAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T20:17:28.592Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
